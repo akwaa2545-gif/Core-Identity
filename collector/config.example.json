@@ -1,0 +1,7 @@
+{
+  "BigFixHost": "bigfix.example.org",
+  "ComputerPrefix": "LAB",
+  "DomainFqdn": "corp.example.org",
+  "DomainName": "CORP",
+  "SqlHost": "sql.example.org"
+}
